@@ -1,0 +1,65 @@
+[
+  {
+    "name": "@takk/mcpcustoms (ESM core)",
+    "path": "dist/index.js",
+    "limit": "14 kB",
+    "brotli": true,
+    "ignore": ["node:fs/promises", "node:path", "node:http", "node:crypto", "node:url"]
+  },
+  {
+    "name": "@takk/mcpcustoms (CJS core)",
+    "path": "dist/index.cjs",
+    "limit": "14 kB",
+    "brotli": true,
+    "ignore": ["node:fs/promises", "node:path", "node:http", "node:crypto", "node:url"]
+  },
+  {
+    "name": "@takk/mcpcustoms/publisher",
+    "path": "dist/publisher/index.js",
+    "limit": "3 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/mcpcustoms/vercel",
+    "path": "dist/vercel/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/mcpcustoms/mcp",
+    "path": "dist/mcp/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/mcpcustoms/integrations",
+    "path": "dist/integrations/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/mcpcustoms/store",
+    "path": "dist/store/index.js",
+    "limit": "2 kB",
+    "brotli": true,
+    "ignore": ["node:fs/promises", "node:path"]
+  },
+  {
+    "name": "@takk/mcpcustoms/web (ESM)",
+    "path": "dist/web/index.js",
+    "limit": "14 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  },
+  {
+    "name": "@takk/mcpcustoms/edge (ESM)",
+    "path": "dist/edge/index.js",
+    "limit": "14 kB",
+    "brotli": true,
+    "ignore": ["node:crypto"]
+  }
+]
